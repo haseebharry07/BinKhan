@@ -21,7 +21,7 @@ export default function App() {
   }, []);
 
   const call = contact && `tel:${contact.phone}`;
-  const chat = (text) => `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(text)}`;
+  const chat = (text) => `https://wa.me/923039795602?text=${encodeURIComponent(text)}`;
 
   return (
     <>
@@ -38,7 +38,7 @@ export default function App() {
         <p>Sofas, beds, dining sets and more. See something you like? Give us a call.</p>
         {contact && (
           <div className="actions">
-            <a className="btn" href={call}>Call {contact.phone}</a>
+            <a className="btn" href={call}>Call +923110697698</a>
             <a className="btn light" href={chat('Hello BinKhan')} target="_blank" rel="noreferrer">WhatsApp us</a>
           </div>
         )}
@@ -70,9 +70,9 @@ export default function App() {
             <img src="/images/bin-khan-logo.png" alt="" />
             <h2>Visit or call BinKhan</h2>
           </div>
-          <p>{contact.address}</p>
-          <p>{contact.hours}</p>
-          <a className="btn light" href={call}>Call {contact.phone}</a>
+          <p>Near Center Park Ghareeb Muhala Road Opposite Abdullah Karyana Store, Chishtiyan</p>
+          <p>Monday - Sunday: 10:00 AM - 10:00 PM</p>
+          <a className="btn light" href={call}>Call +923110697698</a>
         </footer>
       )}
     </>
