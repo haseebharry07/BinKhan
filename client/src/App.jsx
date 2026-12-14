@@ -26,7 +26,10 @@ export default function App() {
   return (
     <>
       <header>
-        <strong>BinKhan</strong>
+        <a className="brand" href="#" aria-label="BinKhan home">
+          <img src="/images/bin-khan-logo.png" alt="BinKhan logo" />
+          <strong>BinKhan</strong>
+        </a>
         {contact && <a className="btn" href={call}>Call us</a>}
       </header>
 
@@ -63,7 +66,10 @@ export default function App() {
 
       {contact && (
         <footer>
-          <h2>Visit or call BinKhan</h2>
+          <div className="footer-brand">
+            <img src="/images/bin-khan-logo.png" alt="" />
+            <h2>Visit or call BinKhan</h2>
+          </div>
           <p>{contact.address}</p>
           <p>{contact.hours}</p>
           <a className="btn light" href={call}>Call {contact.phone}</a>
